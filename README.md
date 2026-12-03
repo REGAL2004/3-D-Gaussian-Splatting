@@ -1,1 +1,1 @@
-#3-D Gaussian Splatting
+##3-D Gaussian Splatting
